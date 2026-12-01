@@ -7,7 +7,7 @@
         <link rel="icon" type="image/png" href="assets/img/favicon/favicon.png" />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-        <link href="https://fonts.googleapis.com/css2?family=PT+Mono&display=swap" rel="stylesheet" />
+        <link href="https://fonts.googleapis.com/css2?family=Boldonse&family=PT+Mono&display=swap" rel="stylesheet" />
         <!-- Tailwind CSS (latest v4, browser build) -->
         <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
         <link rel="stylesheet" href="assets/css/landing-page.css" />
@@ -16,7 +16,7 @@
     <body
         class="relative z-10 m-0 h-full bg-[#000000d6] p-0 font-normal text-white before:absolute before:-z-10 before:block before:h-full before:w-full before:bg-[url(assets/img/community.svg)] before:bg-center before:bg-no-repeat before:content-['']"
     >
-        <main id="main" class="text-[1.2rem] leading-normal font-semibold">
+        <main id="main" class="pb-28 text-[1.2rem] leading-normal font-semibold">
             <div class="mx-auto w-full px-3 pt-12 min-[576px]:max-w-[540px] min-[768px]:max-w-[720px] min-[992px]:max-w-[960px] min-[1200px]:max-w-[1140px] min-[1400px]:max-w-[1320px]">
                 <div class="mx-auto w-full min-[992px]:w-10/12 min-[1200px]:w-9/12">
                     <!-- Code block -->
@@ -85,43 +85,33 @@
                     </div>
 
                     <!-- Contributions -->
-                    <div class="mt-12 flex gap-4 text-center">
-                        <div
-                            class="relative mb-[15px] flex h-[130px] flex-1 flex-col items-center justify-center rounded-[6px] border border-white/5 bg-[#2e2e2e] p-6 [--color:#ff7f50]"
-                        >
-                            <div class="absolute inset-x-0 -top-px mx-auto h-px w-3/4 bg-[linear-gradient(to_right,transparent,var(--color)_25%,var(--color)_75%,transparent)]"></div>
-                            <h1 class="mb-2 text-[calc(1.375rem+1.5vw)] leading-none font-bold text-(--color) min-[1200px]:text-[2.5rem]">8+</h1>
-                            <p class="m-0 font-normal"><small class="text-[0.875em]">Years of Experience</small></p>
+                    <div class="mt-20 grid gap-x-6 gap-y-12 min-[576px]:grid-cols-2 min-[768px]:grid-cols-3 min-[992px]:grid-cols-5">
+                        <div>
+                            <p class="font-(family-name:--font-display) text-[2.6rem] leading-[1.4] font-normal text-[#ff7f50]">8+</p>
+                            <h3 class="mt-3 font-(family-name:--font-display) text-[1rem] leading-[1.7] font-normal text-white">Years of Experience</h3>
+                            <p class="mt-2 font-(family-name:--font-code) text-[0.8rem] font-normal text-white/50">JavaScript Apps.</p>
                         </div>
-                        <div
-                            class="relative mb-[15px] flex h-[130px] flex-1 flex-col items-center justify-center rounded-[6px] border border-white/5 bg-[#2e2e2e] p-6 [--color:#4dcfae]"
-                        >
-                            <div class="absolute inset-x-0 -top-px mx-auto h-px w-3/4 bg-[linear-gradient(to_right,transparent,var(--color)_25%,var(--color)_75%,transparent)]"></div>
-                            <h1 class="mb-2 text-[calc(1.375rem+1.5vw)] leading-none font-bold text-(--color) min-[1200px]:text-[2.5rem]">10</h1>
-                            <p class="m-0 font-normal"><small class="text-[0.875em]">Articles</small></p>
+                        <div>
+                            <p class="font-(family-name:--font-display) text-[2.6rem] leading-[1.4] font-normal text-[#4dcfae]">10</p>
+                            <h3 class="mt-3 font-(family-name:--font-display) text-[1rem] leading-[1.7] font-normal text-white">Articles</h3>
+                            <p class="mt-2 font-(family-name:--font-code) text-[0.8rem] font-normal text-white/50">Technical write-ups.</p>
                         </div>
-                        <div
-                            class="relative mb-[15px] flex h-[130px] flex-1 flex-col items-center justify-center rounded-[6px] border border-white/5 bg-[#2e2e2e] p-6 [--color:#e977bd]"
-                        >
-                            <div class="absolute inset-x-0 -top-px mx-auto h-px w-3/4 bg-[linear-gradient(to_right,transparent,var(--color)_25%,var(--color)_75%,transparent)]"></div>
-                            <h1 class="mb-2 text-[calc(1.375rem+1.5vw)] leading-none font-bold text-(--color) min-[1200px]:text-[2.5rem]">100+</h1>
-                            <p class="m-0 font-normal"><small class="text-[0.875em]">Problem Solving</small></p>
+                        <div>
+                            <p class="font-(family-name:--font-display) text-[2.6rem] leading-[1.4] font-normal text-[#e977bd]">100+</p>
+                            <h3 class="mt-3 font-(family-name:--font-display) text-[1rem] leading-[1.7] font-normal text-white">Problems Solved</h3>
+                            <p class="mt-2 font-(family-name:--font-code) text-[0.8rem] font-normal text-white/50">DSA practice on LeetCode.</p>
                         </div>
-                        <div
-                            class="relative mb-[15px] flex h-[130px] flex-1 flex-col items-center justify-center rounded-[6px] border border-white/5 bg-[#2e2e2e] p-6 [--color:#becc14]"
-                        >
-                            <div class="absolute inset-x-0 -top-px mx-auto h-px w-3/4 bg-[linear-gradient(to_right,transparent,var(--color)_25%,var(--color)_75%,transparent)]"></div>
-                            <h1 class="mb-2 text-[calc(1.375rem+1.5vw)] leading-none font-bold text-(--color) min-[1200px]:text-[2.5rem]">02</h1>
-                            <p class="m-0 font-normal"><small class="text-[0.875em]">Plugins</small></p>
+                        <div>
+                            <p class="font-(family-name:--font-display) text-[2.6rem] leading-[1.4] font-normal text-[#becc14]">02</p>
+                            <h3 class="mt-3 font-(family-name:--font-display) text-[1rem] leading-[1.7] font-normal text-white">Plugins</h3>
+                            <p class="mt-2 font-(family-name:--font-code) text-[0.8rem] font-normal text-white/50">VS Code theme, carousel.</p>
                         </div>
-                        <a
-                            target="_blank"
-                            href="https://github.com/kawsarBinSiraj/web-tools"
-                            class="relative mb-[15px] flex h-[130px] flex-1 flex-col items-center justify-center rounded-[6px] border border-white/5 bg-[#2e2e2e] p-6 text-white no-underline [--color:#c77dff]"
-                        >
-                            <div class="absolute inset-x-0 -top-px mx-auto h-px w-3/4 bg-[linear-gradient(to_right,transparent,var(--color)_25%,var(--color)_75%,transparent)]"></div>
-                            <h1 class="mb-2 text-[calc(1.375rem+1.5vw)] leading-none font-bold text-(--color) min-[1200px]:text-[2.5rem]">30+</h1>
-                            <p class="m-0 font-normal"><small class="text-[0.875em]">Tools</small></p>
+                        <a href="https://github.com/kawsarBinSiraj/web-tools" target="_blank" class="group block text-white!">
+                            <p class="font-(family-name:--font-display) text-[2.6rem] leading-[1.4] font-normal text-[#c77dff]">30+</p>
+                            <h3 class="mt-3 font-(family-name:--font-display) text-[1rem] leading-[1.7] font-normal text-white underline-offset-4 group-hover:underline">
+                                Tools ↗
+                            </h3>
+                            <p class="mt-2 font-(family-name:--font-code) text-[0.8rem] font-normal text-white/50">Open-source utilities.</p>
                         </a>
                     </div>
                 </div>
