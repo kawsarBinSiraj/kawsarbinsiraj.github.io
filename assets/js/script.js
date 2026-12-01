@@ -76,12 +76,28 @@ $(document).ready(function () {
         $(this).toggleClass('normal');
     });
 
-    // Bootstrap Modal Animation
-    $(".modal").each(function (l) {
-        $(this).on("show.bs.modal", function (l) {
-            var o = $(this).attr("data-easein");
-            "shake" == o ? $(".modal-dialog").velocity("callout." + o) : "pulse" == o ? $(".modal-dialog").velocity("callout." + o) : "tada" == o ? $(".modal-dialog").velocity("callout." + o) : "flash" == o ? $(".modal-dialog").velocity("callout." + o) : "bounce" == o ? $(".modal-dialog").velocity("callout." + o) : "swing" == o ? $(".modal-dialog").velocity("callout." + o) : $(".modal-dialog").velocity("transition." + o)
-        })
+    // Modal (native <dialog>) with Velocity entrance animation
+    $('[data-modal-open]').on('click', function (e) {
+        e.preventDefault();
+        var dialog = document.querySelector($(this).attr('data-modal-open'));
+        if (!dialog || dialog.open) return;
+        dialog.showModal();
+        var o = $(dialog).attr('data-easein');
+        if (o && $.fn.velocity) {
+            var callouts = ['shake', 'pulse', 'tada', 'flash', 'bounce', 'swing'];
+            $(dialog).velocity((callouts.indexOf(o) > -1 ? 'callout.' : 'transition.') + o);
+        }
+    });
+    $('[data-modal-close]').on('click', function () {
+        $(this).closest('dialog')[0].close();
+    });
+    // close when clicking the backdrop
+    $('dialog').on('click', function (e) {
+        if (e.target === this) this.close();
+    });
+    // Velocity leaves inline display/opacity/transform behind; clear them so the closed dialog hides
+    $('dialog').on('close', function () {
+        $(this).velocity('stop').removeAttr('style');
     });
 
     // MenuStyleAfterScroll
@@ -129,11 +145,6 @@ $(document).ready(function () {
     //         });
     //     }
     // });
-
-    // bootstrap tooltip 
-    $(function () {
-        $('[data-toggle="tooltip"]').length ? $('[data-toggle="tooltip"]').tooltip() : null;
-    })
 
     // Responsiveness with JQ
     if ($(window).width() < 576) {
